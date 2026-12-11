@@ -1,35 +1,88 @@
 {
   "version": "2.0",
-  "dataset_id": "on008940",
-  "source": "openneuro",
-  "source_id": "ds008940",
+  "pipeline_stage": "validated",
   "title": "Dietary identity and the neural categorization of food images: an open EEG dataset with Food-pics stimuli",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Attila Pohlmann": {},
     "Silvia Noroña": {},
     "Marithza Vélez": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008940.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fpsyg.2014.00617",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.3389/fpsyg.2019.00307",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008940",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008940",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.7717/peerj.10700",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
-    "eeg"
-  ],
-  "datatypes": [
-    "eeg"
   ],
   "funding_references": [
     {
       "funder_name": "This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors."
     }
   ],
-  "acknowledgements": "Stimuli are images from the Food-pics database (Blechert et al., 2014, 2019)."
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".m",
+    ".md",
+    ".set",
+    ".tsv"
+  ],
+  "description": "This dataset contains 14-channel EMOTIV EEG recordings from 77 adults who categorized 37 prepared-food images from the Food-pics database as meat or vegetarian. Each recording includes an eyes-open/eyes-closed resting baseline preceding the task. The release provides minimally processed EDF files with events, signal and contact quality channels, participant dietary-preference profiles, and EEGLAB derivatives.",
+  "methods_description": "EEG was recorded with an EMOTIV EPOC X headset (EPOC+ for four recordings) at 128 or 256 Hz, with 256 Hz recordings downsampled to 128 Hz. Stimuli were presented and event markers logged by the EmotivLABS web-based platform. Participants pressed M or X to classify 37 food images, each shown twice, after 30-s eyes-open and 30-s eyes-closed resting segments.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "food images"
+    },
+    {
+      "term": "categorization"
+    },
+    {
+      "term": "dietary identity"
+    },
+    {
+      "term": "EMOTIV"
+    },
+    {
+      "term": "Food-pics"
+    }
+  ],
+  "source_hash": "96c0e75f5f7bbed5ecb0d68258febc2770183372929400dd1a1d10759dc6b205"
 }
