@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008940-blue)](https://doi.org/10.82901/nemar.on008940)
+
 # Dietary identity and the neural categorization of food images: an open EEG dataset with Food-pics stimuli
 
 ## Overview
