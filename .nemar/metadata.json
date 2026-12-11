@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dietary identity and the neural categorization of food images: an open EEG dataset with Food-pics stimuli",
-  "description": "An open EEG dataset from 77 adults who categorized 37 prepared-food images from the Food-pics database as meat or vegetarian. Recordings were made with a 14-channel EMOTIV EPOC X or EPOC+ headset. Each recording includes an eyes-open/eyes-closed resting baseline, device contact and EEG quality channels, and participant dietary-preference profiles. The data support research on the neural categorization of food and on dietary identity.",
-  "methods_description": "14-channel EMOTIV EPOC X EEG (four recordings on EPOC+) was recorded at 128 Hz. Recordings made at 256 Hz were downsampled with a zero-phase anti-aliasing filter. Participants completed a 30-s eyes-open and a 30-s eyes-closed resting baseline, followed by a categorization task. In the task, 37 food images were each shown twice and participants pressed M (meat) or X (vegetarian). Stimuli and event markers were delivered by the EmotivLABS web-based platform. Data are minimally processed, with only the device's built-in filtering applied.",
+  "description": "A 14-channel EMOTIV EPOC X EEG dataset from 77 adults who categorized prepared-food images as meat or vegetarian, supporting research on dietary identity and the neural categorization of food. Each recording includes a short eyes-open/eyes-closed resting baseline, per-trial behavioral responses, and device contact and EEG quality channels. Data are minimally processed and shared in BIDS format with EEGLAB derivatives and Food-pics stimulus metadata.",
+  "methods_description": "EEG was recorded with an EMOTIV EPOC X (four recordings on the EPOC+) at 128 Hz; 256 Hz recordings were downsampled with a zero-phase anti-aliasing filter. Participants viewed 37 Food-pics images twice and pressed M (meat) or X (vegetarian). Stimuli and event markers were delivered through the EmotivLABS web-based platform. Each recording is preceded by a 30-s eyes-open and a 30-s eyes-closed resting segment.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -16,19 +16,19 @@
       "term": "EEG"
     },
     {
-      "term": "EMOTIV"
+      "term": "food categorization"
     },
     {
-      "term": "food images"
-    },
-    {
-      "term": "categorization"
+      "term": "Food-pics"
     },
     {
       "term": "dietary identity"
     },
     {
-      "term": "Food-pics"
+      "term": "EMOTIV"
+    },
+    {
+      "term": "vegetarian"
     },
     {
       "term": "Electroencephalography",
@@ -66,6 +66,11 @@
       "identifier": "10.7717/peerj.10700",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds008940",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -87,7 +92,8 @@
     ".m",
     ".md",
     ".set",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "96c0e75f5f7bbed5ecb0d68258febc2770183372929400dd1a1d10759dc6b205"
+  "source_hash": "d14567e0d0c8114621c3b9857698e32f81d7b3edd30ba74ca6ac51549d487568"
 }
