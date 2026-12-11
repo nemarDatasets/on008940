@@ -20,12 +20,13 @@
     "https://doi.org/10.3389/fpsyg.2014.00617",
     "https://doi.org/10.3389/fpsyg.2019.00307"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds008940.v1.0.0",
+  "DatasetDOI": "10.82901/nemar.on008940",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds008940.v1.0.0",
       "URL": "https://openneuro.org/datasets/ds008940/versions/1.0.0",
       "Version": "1.0.0"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
